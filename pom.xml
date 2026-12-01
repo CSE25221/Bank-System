@@ -34,3 +34,8 @@
         </plugins>
     </build>
 </project>
+<dependency>
+    <groupId>com.microsoft.sqlserver</groupId>
+    <artifactId>mssql-jdbc</artifactId>
+    <version>12.8.1.jre11</version>
+</dependency>
